@@ -1,6 +1,6 @@
 # Guide to the formalization
 
-This guide is for readers who want to check the Lean project against the [paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7891878). The [README](README.md) has the table of the 17 numbered results.
+This guide is for readers who want to check the Lean project against the [paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7893838). The [README](README.md) has the table of the 17 numbered results.
 
 - [Claims without a number](#claims-without-a-number)
 - [Reading the statements](#reading-the-statements)

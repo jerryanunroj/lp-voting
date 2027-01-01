@@ -2,7 +2,7 @@
 
 **Jerry Anunrojwong** · Yale School of Management
 
-**[Read the paper on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7891878)**
+**[Read the paper on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7893838)**
 
 [Lean statements of the 17 numbered results](Voting.lean) · [Guide to the formalization](GUIDE.md) · [Verification record](verification.txt)
 
@@ -62,7 +62,7 @@ lake env lean -DautoImplicit=false ProofMap.lean
   author = {Jerry Anunrojwong},
   title  = {The Value of Geometry in Ordinal Voting},
   year   = {2027},
-  note   = {SSRN working paper 7891878},
-  url    = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7891878}
+  note   = {SSRN working paper 7893838},
+  url    = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7893838}
 }
 ```
